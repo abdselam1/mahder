@@ -1,0 +1,2192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محظرة بالقرآن نهتدي | الأستاذة أم محمد</title>
+    <meta name="description" content="محظرة قرآنية متخصصة في تعليم الحروف العربية للأطفال، وتحفيظ القرآن الكريم وتجويده للنساء والأطفال في عين الطلح، نواكشوط - بقيادة الأستاذة أم محمد.">
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts: Arabic (Cairo + Amiri) + French/Modern (Montserrat + Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* ============================================================
+           CSS CUSTOM PROPERTIES
+           ============================================================ */
+        :root {
+            /* Colors */
+            --color-emerald-deep: #064e3b;
+            --color-emerald: #0a6b52;
+            --color-emerald-light: #0d8a6a;
+            --color-emerald-surface: #0b5e47;
+            --color-gold: #d97706;
+            --color-gold-light: #f0a83a;
+            --color-gold-pale: #fef3c7;
+            --color-gold-subtle: #fde9b0;
+            --color-cream: #fdfaf3;
+            --color-cream-warm: #f9f4e8;
+            --color-off-white: #fefefb;
+            --color-soft-gray: #e8e3d7;
+            --color-text-dark: #1a1a14;
+            --color-text-medium: #4a4538;
+            --color-text-light: #6b6352;
+            --color-white: #ffffff;
+
+            /* Glassmorphism */
+            --glass-bg: rgba(255, 255, 255, 0.12);
+            --glass-bg-strong: rgba(255, 255, 255, 0.2);
+            --glass-border: rgba(255, 255, 255, 0.25);
+            --glass-blur: blur(18px);
+            --glass-blur-light: blur(10px);
+
+            /* Shadows */
+            --shadow-soft: 0 4px 24px rgba(6, 78, 59, 0.08);
+            --shadow-elevated: 0 12px 40px rgba(6, 78, 59, 0.14);
+            --shadow-gold-glow: 0 0 32px rgba(217, 119, 6, 0.25);
+            --shadow-card-hover: 0 20px 48px rgba(6, 78, 59, 0.18);
+
+            /* Typography - Default Arabic */
+            --font-heading: 'Cairo', sans-serif;
+            --font-body: 'Amiri', serif;
+
+            /* Spacing */
+            --section-padding: clamp(4rem, 8vw, 7rem);
+            --container-max: 1200px;
+            --nav-height: 72px;
+
+            /* Border Radius */
+            --radius-sm: 10px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --radius-xl: 32px;
+            --radius-full: 9999px;
+
+            /* Transitions */
+            --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+            --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+            --duration-fast: 200ms;
+            --duration-normal: 350ms;
+            --duration-slow: 600ms;
+
+            /* Direction-aware defaults */
+            --text-align: right;
+            --reverse-align: left;
+        }
+
+        /* French (LTR) overrides */
+        :root[dir="ltr"] {
+            --font-heading: 'Montserrat', 'Cairo', sans-serif;
+            --font-body: 'Inter', 'Amiri', serif;
+            --text-align: left;
+            --reverse-align: right;
+        }
+
+        /* ============================================================
+           RESET & BASE
+           ============================================================ */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-cream);
+            color: var(--color-text-dark);
+            line-height: 1.8;
+            overflow-x: hidden;
+            text-align: var(--text-align);
+            min-height: 100vh;
+            transition: font-family var(--duration-normal) var(--ease-out-expo);
+        }
+
+        ::selection {
+            background-color: var(--color-gold-pale);
+            color: var(--color-emerald-deep);
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--color-gold);
+            outline-offset: 3px;
+            border-radius: 6px;
+        }
+
+        /* ============================================================
+           TYPOGRAPHY
+           ============================================================ */
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.35;
+            color: var(--color-emerald-deep);
+            transition: font-family var(--duration-normal) var(--ease-out-expo);
+        }
+        h1 {
+            font-size: clamp(2.4rem, 5.5vw, 4rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+        h2 {
+            font-size: clamp(1.8rem, 3.8vw, 2.6rem);
+            font-weight: 700;
+        }
+        h3 {
+            font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+            font-weight: 600;
+        }
+        p {
+            color: var(--color-text-medium);
+            font-size: 1.1rem;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color var(--duration-fast) var(--ease-out-expo);
+        }
+
+        /* ============================================================
+           CONTAINER & LAYOUT
+           ============================================================ */
+        .container {
+            max-width: var(--container-max);
+            margin-inline: auto;
+            padding-inline: clamp(1.2rem, 4vw, 2.5rem);
+        }
+        .section {
+            padding-block: var(--section-padding);
+            position: relative;
+        }
+
+        /* ============================================================
+           ISLAMIC GEOMETRIC PATTERN (Subtle SVG)
+           ============================================================ */
+        .geometric-bg {
+            position: relative;
+        }
+        .geometric-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.035;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23064e3b' stroke-width='0.8'%3E%3Cpath d='M60 10 L75 35 L100 40 L82 62 L85 88 L60 76 L35 88 L38 62 L20 40 L45 35 Z'/%3E%3Ccircle cx='60' cy='60' r='28'/%3E%3Cpath d='M60 32 L60 88 M32 60 L88 60'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: 100px 100px;
+            background-repeat: repeat;
+        }
+        .geometric-bg>* {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ============================================================
+           NAVIGATION - Glassmorphism
+           ============================================================ */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            height: var(--nav-height);
+            transition: all var(--duration-normal) var(--ease-out-expo);
+            padding-inline: clamp(1rem, 3vw, 2rem);
+        }
+        .nav--scrolled {
+            background: rgba(6, 78, 59, 0.82);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+        }
+        .nav__inner {
+            max-width: var(--container-max);
+            margin-inline: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+            gap: 1rem;
+        }
+        .nav__brand {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1.15rem;
+            color: #fff;
+            white-space: nowrap;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+            transition: all var(--duration-fast);
+            flex-shrink: 0;
+        }
+        .nav__brand-icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        .nav__right {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+        .nav__links {
+            display: flex;
+            align-items: center;
+            gap: 0.2rem;
+            list-style: none;
+        }
+        .nav__links a {
+            display: inline-block;
+            padding: 0.45rem 0.9rem;
+            border-radius: var(--radius-full);
+            color: rgba(255, 255, 255, 0.9);
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all var(--duration-fast) var(--ease-out-expo);
+            position: relative;
+            white-space: nowrap;
+        }
+        .nav__links a:hover,
+        .nav__links a:focus-visible {
+            color: #fff;
+            background: rgba(255, 255, 255, 0.13);
+            outline: none;
+        }
+        .nav__links a::after {
+            content: '';
+            position: absolute;
+            bottom: 2px;
+            left: 50%;
+            transform: translateX(-50%) scaleX(0);
+            width: 55%;
+            height: 2px;
+            background: var(--color-gold-light);
+            border-radius: 2px;
+            transition: transform var(--duration-fast) var(--ease-out-expo);
+        }
+        .nav__links a:hover::after {
+            transform: translateX(-50%) scaleX(1);
+        }
+        .nav__cta {
+            background: var(--color-gold) !important;
+            color: #fff !important;
+            padding: 0.5rem 1.3rem !important;
+            border-radius: var(--radius-full) !important;
+            font-weight: 700 !important;
+            box-shadow: 0 4px 16px rgba(217, 119, 6, 0.35);
+            transition: all var(--duration-fast) var(--ease-spring) !important;
+        }
+        .nav__cta:hover {
+            background: var(--color-gold-light) !important;
+            box-shadow: 0 6px 22px rgba(217, 119, 6, 0.5) !important;
+            transform: translateY(-2px);
+        }
+        .nav__cta::after {
+            display: none !important;
+        }
+
+        /* Language Switcher */
+        .lang-switch {
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #fff;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 0.4rem 0.85rem;
+            border-radius: var(--radius-full);
+            cursor: pointer;
+            transition: all var(--duration-fast) var(--ease-out-expo);
+            white-space: nowrap;
+            -webkit-tap-highlight-color: transparent;
+            flex-shrink: 0;
+        }
+        .lang-switch:hover {
+            background: rgba(255, 255, 255, 0.25);
+            border-color: rgba(255, 255, 255, 0.5);
+            transform: scale(1.04);
+        }
+        .lang-switch__icon {
+            font-size: 1rem;
+        }
+
+        /* Hamburger */
+        .nav__hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 8px;
+            z-index: 1001;
+            background: none;
+            border: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .nav__hamburger span {
+            display: block;
+            width: 26px;
+            height: 2.5px;
+            background: #fff;
+            border-radius: 3px;
+            transition: all var(--duration-fast) var(--ease-out-expo);
+        }
+        .nav__hamburger--open span:nth-child(1) {
+            transform: translateY(7.5px) rotate(45deg);
+        }
+        .nav__hamburger--open span:nth-child(2) {
+            opacity: 0;
+        }
+        .nav__hamburger--open span:nth-child(3) {
+            transform: translateY(-7.5px) rotate(-45deg);
+        }
+
+        /* Mobile Menu */
+        .nav__mobile-menu {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(6, 78, 59, 0.96);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            z-index: 999;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity var(--duration-normal) var(--ease-out-expo);
+        }
+        .nav__mobile-menu--open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .nav__mobile-menu a {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: #fff;
+            font-weight: 600;
+            padding: 0.6rem 2rem;
+            border-radius: var(--radius-full);
+            transition: background var(--duration-fast);
+        }
+        .nav__mobile-menu a:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+        .nav__mobile-menu .nav__cta {
+            margin-top: 0.3rem;
+            font-size: 1.05rem;
+        }
+        .nav__mobile-menu .lang-switch {
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            padding: 0.5rem 1.2rem;
+        }
+
+        /* ============================================================
+           HERO SECTION
+           ============================================================ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(170deg, #042e23 0%, var(--color-emerald-deep) 30%, #053d2e 55%, #042e23 100%);
+            overflow: hidden;
+            padding-top: var(--nav-height);
+            text-align: center;
+        }
+        .hero__particles {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+        }
+        .hero__pattern {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.04;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M40 5 L52 28 L78 35 L60 52 L63 78 L40 65 L17 78 L20 52 L2 35 L28 28 Z' fill='none' stroke='%23d97706' stroke-width='1.2'/%3E%3C/svg%3E");
+            background-size: 70px 70px;
+            background-repeat: repeat;
+        }
+        .hero__content {
+            position: relative;
+            z-index: 2;
+            max-width: 780px;
+            margin-inline: auto;
+            padding-inline: 1.5rem;
+        }
+        .hero__badge {
+            display: inline-block;
+            background: rgba(217, 119, 6, 0.2);
+            border: 1px solid rgba(217, 119, 6, 0.4);
+            color: var(--color-gold-light);
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 0.45rem 1.4rem;
+            border-radius: var(--radius-full);
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.03em;
+        }
+        .hero__title {
+            color: #fff;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 16px rgba(0, 0, 0, 0.35);
+        }
+        .hero__title .gold-accent {
+            color: var(--color-gold-light);
+        }
+        .hero__subtitle {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: clamp(1.1rem, 2vw, 1.35rem);
+            margin-bottom: 2rem;
+            font-family: var(--font-body);
+            line-height: 1.9;
+            max-width: 600px;
+            margin-inline: auto;
+        }
+        .hero__actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.85rem 2rem;
+            border-radius: var(--radius-full);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            transition: all var(--duration-fast) var(--ease-spring);
+            text-align: center;
+            white-space: nowrap;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .btn--primary {
+            background: var(--color-gold);
+            color: #fff;
+            box-shadow: 0 8px 28px rgba(217, 119, 6, 0.4);
+        }
+        .btn--primary:hover {
+            background: var(--color-gold-light);
+            box-shadow: 0 12px 36px rgba(217, 119, 6, 0.55);
+            transform: translateY(-3px);
+        }
+        .btn--outline {
+            background: transparent;
+            color: #fff;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+        }
+        .btn--outline:hover {
+            border-color: #fff;
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateY(-3px);
+        }
+        .btn--sm {
+            padding: 0.55rem 1.3rem;
+            font-size: 0.9rem;
+        }
+        .btn--lg {
+            padding: 1rem 2.6rem;
+            font-size: 1.15rem;
+        }
+
+        /* Scroll indicator */
+        .hero__scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            animation: floatUpDown 2.5s ease-in-out infinite;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.75rem;
+            font-family: var(--font-heading);
+            -webkit-tap-highlight-color: transparent;
+        }
+        .hero__scroll-indicator span {
+            font-size: 1.5rem;
+        }
+        @keyframes floatUpDown {
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            50% {
+                transform: translateX(-50%) translateY(-12px);
+            }
+        }
+
+        /* ============================================================
+           REVEAL ON SCROLL
+           ============================================================ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity var(--duration-slow) var(--ease-out-expo),
+                transform var(--duration-slow) var(--ease-out-expo);
+        }
+        .reveal--visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal--delay-1 {
+            transition-delay: 100ms;
+        }
+        .reveal--delay-2 {
+            transition-delay: 200ms;
+        }
+        .reveal--delay-3 {
+            transition-delay: 300ms;
+        }
+        .reveal--delay-4 {
+            transition-delay: 400ms;
+        }
+
+        /* ============================================================
+           ABOUT / SOCIAL PROOF
+           ============================================================ */
+        .about {
+            background: var(--color-off-white);
+        }
+        .about__grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(2rem, 5vw, 4rem);
+            align-items: center;
+        }
+        .about__image-wrapper {
+            position: relative;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+            background: linear-gradient(145deg, var(--color-emerald-deep), #053d2e);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-elevated);
+        }
+        .about__image-placeholder {
+            text-align: center;
+            color: #fff;
+            padding: 2rem;
+        }
+        .about__image-placeholder .icon-circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 3rem;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+        }
+        .about__image-placeholder p {
+            color: rgba(255, 255, 255, 0.85);
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .about__content h2 {
+            margin-bottom: 1rem;
+        }
+        .about__content .teacher-name {
+            color: var(--color-gold);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .about__features {
+            list-style: none;
+            margin-top: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+        .about__features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.7rem;
+            font-family: var(--font-heading);
+            font-weight: 500;
+            color: var(--color-text-medium);
+        }
+        .about__features .check-icon {
+            flex-shrink: 0;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: var(--color-emerald-light);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+        }
+
+        /* ============================================================
+           PROGRAMS SECTION
+           ============================================================ */
+        .programs {
+            background: var(--color-cream-warm);
+        }
+        .programs__header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .programs__header h2 {
+            margin-bottom: 0.6rem;
+        }
+        .programs__header p {
+            max-width: 550px;
+            margin-inline: auto;
+            color: var(--color-text-light);
+        }
+        .programs__grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.8rem;
+        }
+
+        /* Glassmorphism Cards */
+        .card {
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: var(--glass-blur-light);
+            -webkit-backdrop-filter: var(--glass-blur-light);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            border-radius: var(--radius-lg);
+            padding: 2rem 1.8rem;
+            transition: all var(--duration-normal) var(--ease-out-expo);
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            cursor: default;
+        }
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light), var(--color-gold));
+            opacity: 0;
+            transition: opacity var(--duration-normal);
+            border-radius: 0 0 4px 4px;
+        }
+        .card:hover {
+            box-shadow: var(--shadow-card-hover);
+            transform: translateY(-6px);
+            border-color: rgba(217, 119, 6, 0.25);
+        }
+        .card:hover::before {
+            opacity: 1;
+        }
+        .card__icon {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .card h3 {
+            margin-bottom: 0.6rem;
+            font-size: 1.3rem;
+        }
+        .card p {
+            color: var(--color-text-light);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+        .card__tag {
+            display: inline-block;
+            margin-top: 1rem;
+            background: var(--color-gold-pale);
+            color: var(--color-gold);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 0.3rem 0.9rem;
+            border-radius: var(--radius-full);
+        }
+
+        /* ============================================================
+           PRICING SECTION
+           ============================================================ */
+        .pricing {
+            background: var(--color-off-white);
+        }
+        .pricing__header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .pricing__header h2 {
+            margin-bottom: 0.5rem;
+        }
+        .pricing__grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.8rem;
+            max-width: 1000px;
+            margin-inline: auto;
+        }
+        .pricing-card {
+            background: #fff;
+            border-radius: var(--radius-lg);
+            padding: 2.2rem 2rem;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--color-soft-gray);
+            transition: all var(--duration-normal) var(--ease-out-expo);
+            position: relative;
+            text-align: center;
+        }
+        .pricing-card--featured {
+            border-color: var(--color-gold);
+            box-shadow: var(--shadow-gold-glow);
+            transform: scale(1.03);
+            z-index: 2;
+            background: #fffef9;
+        }
+        .pricing-card--featured::after {
+            content: attr(data-badge);
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--color-gold);
+            color: #fff;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 0.3rem 1.2rem;
+            border-radius: var(--radius-full);
+            white-space: nowrap;
+            box-shadow: 0 4px 16px rgba(217, 119, 6, 0.3);
+        }
+        .pricing-card:hover {
+            box-shadow: var(--shadow-card-hover);
+            transform: translateY(-4px);
+        }
+        .pricing-card--featured:hover {
+            transform: scale(1.03) translateY(-4px);
+        }
+        .pricing-card__icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.8rem;
+        }
+        .pricing-card h3 {
+            margin-bottom: 0.4rem;
+        }
+        .pricing-card__age {
+            color: var(--color-text-light);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-family: var(--font-heading);
+        }
+        .pricing-card__value {
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1.1rem;
+            color: var(--color-emerald);
+            margin-bottom: 1.2rem;
+            padding: 0.5rem 1rem;
+            background: #f0faf6;
+            border-radius: var(--radius-sm);
+            display: inline-block;
+        }
+        .pricing-card ul {
+            list-style: none;
+            text-align: var(--text-align);
+            margin-bottom: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+        .pricing-card ul li {
+            font-size: 0.95rem;
+            color: var(--color-text-medium);
+            padding-inline-start: 1.4rem;
+            position: relative;
+            font-family: var(--font-heading);
+        }
+        .pricing-card ul li::before {
+            content: '✦';
+            position: absolute;
+            inset-inline-start: 0;
+            color: var(--color-gold);
+            font-size: 0.7rem;
+            top: 0.15rem;
+        }
+
+        /* ============================================================
+           URGENCY / COUNTDOWN
+           ============================================================ */
+        .urgency {
+            background: linear-gradient(160deg, #053d2e, var(--color-emerald-deep));
+            color: #fff;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .urgency::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            opacity: 0.06;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Ccircle cx='30' cy='30' r='14' fill='none' stroke='%23fff' stroke-width='1'/%3E%3Cpath d='M30 16 L30 44 M16 30 L44 30' stroke='%23fff' stroke-width='0.6'/%3E%3C/svg%3E");
+            background-size: 55px 55px;
+        }
+        .urgency__inner {
+            position: relative;
+            z-index: 1;
+            max-width: 650px;
+            margin-inline: auto;
+        }
+        .urgency h2 {
+            color: #fff;
+            margin-bottom: 0.5rem;
+        }
+        .urgency p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 2rem;
+        }
+        .countdown {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .countdown__item {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: var(--radius-md);
+            padding: 1.2rem 1.4rem;
+            min-width: 80px;
+            text-align: center;
+            transition: transform var(--duration-fast);
+        }
+        .countdown__item:hover {
+            transform: scale(1.06);
+        }
+        .countdown__number {
+            font-family: var(--font-heading);
+            font-weight: 900;
+            font-size: 2.4rem;
+            color: var(--color-gold-light);
+            line-height: 1;
+            display: block;
+        }
+        .countdown__label {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.75);
+            font-family: var(--font-heading);
+            margin-top: 0.3rem;
+            display: block;
+        }
+        .urgency__badge {
+            display: inline-block;
+            margin-top: 1.5rem;
+            background: rgba(255, 60, 60, 0.2);
+            border: 1px solid rgba(255, 100, 100, 0.5);
+            color: #ffb3b3;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 0.5rem 1.4rem;
+            border-radius: var(--radius-full);
+            animation: pulseBadge 2s ease-in-out infinite;
+        }
+        @keyframes pulseBadge {
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(255, 80, 80, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 0 18px rgba(255, 80, 80, 0);
+            }
+        }
+
+        /* ============================================================
+           CONTACT SECTION
+           ============================================================ */
+        .contact {
+            background: var(--color-cream-warm);
+        }
+        .contact__grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(2rem, 5vw, 4rem);
+            align-items: start;
+        }
+        .contact__info h2 {
+            margin-bottom: 1rem;
+        }
+        .contact__info .location {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-heading);
+            color: var(--color-text-medium);
+            margin-bottom: 0.5rem;
+        }
+        .contact__info .location span {
+            font-size: 1.3rem;
+        }
+
+        /* Form */
+        .form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.1rem;
+            background: #fff;
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--color-soft-gray);
+        }
+        .form__group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+        .form__group label {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--color-text-dark);
+        }
+        .form__group input,
+        .form__group select,
+        .form__group textarea {
+            padding: 0.8rem 1rem;
+            border: 2px solid var(--color-soft-gray);
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            background: var(--color-off-white);
+            transition: border-color var(--duration-fast), box-shadow var(--duration-fast);
+            resize: vertical;
+            color: var(--color-text-dark);
+        }
+        .form__group input:focus,
+        .form__group select:focus,
+        .form__group textarea:focus {
+            outline: none;
+            border-color: var(--color-emerald-light);
+            box-shadow: 0 0 0 4px rgba(13, 138, 106, 0.1);
+        }
+        .form__group input.error,
+        .form__group select.error,
+        .form__group textarea.error {
+            border-color: #e53e3e;
+            box-shadow: 0 0 0 4px rgba(229, 62, 62, 0.08);
+        }
+        .form__error-msg {
+            color: #e53e3e;
+            font-size: 0.8rem;
+            font-family: var(--font-heading);
+            display: none;
+        }
+        .form__error-msg--visible {
+            display: block;
+        }
+        .form__success {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+            background: #f0faf6;
+            border-radius: var(--radius-md);
+            color: var(--color-emerald);
+            font-family: var(--font-heading);
+            font-weight: 600;
+        }
+        .form__success--visible {
+            display: block;
+        }
+        .form button[type="submit"] {
+            align-self: flex-start;
+        }
+
+        /* ============================================================
+           FOOTER
+           ============================================================ */
+        .footer {
+            background: #042e23;
+            color: rgba(255, 255, 255, 0.7);
+            padding-block: 2.5rem;
+            text-align: center;
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+        }
+        .footer strong {
+            color: var(--color-gold-light);
+        }
+        .footer .footer__brand {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ============================================================
+           FLOATING WHATSAPP BUTTON
+           ============================================================ */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 28px;
+            inset-inline-end: 28px;
+            z-index: 998;
+            width: 58px;
+            height: 58px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 28px rgba(37, 211, 102, 0.45);
+            cursor: pointer;
+            transition: all var(--duration-fast) var(--ease-spring);
+            -webkit-tap-highlight-color: transparent;
+            text-decoration: none;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.12);
+            box-shadow: 0 14px 36px rgba(37, 211, 102, 0.6);
+        }
+        .whatsapp-float svg {
+            width: 30px;
+            height: 30px;
+            fill: #fff;
+        }
+        .whatsapp-float__tooltip {
+            position: absolute;
+            inset-inline-end: 70px;
+            background: #fff;
+            color: #075e54;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-full);
+            white-space: nowrap;
+            box-shadow: var(--shadow-soft);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity var(--duration-fast);
+        }
+        .whatsapp-float:hover .whatsapp-float__tooltip {
+            opacity: 1;
+        }
+
+        /* ============================================================
+           RESPONSIVE
+           ============================================================ */
+        @media (max-width: 900px) {
+            .about__grid {
+                grid-template-columns: 1fr;
+            }
+            .about__image-wrapper {
+                order: -1;
+                max-width: 400px;
+                margin-inline: auto;
+            }
+            .contact__grid {
+                grid-template-columns: 1fr;
+            }
+            .nav__links {
+                display: none;
+            }
+            .nav__hamburger {
+                display: flex;
+            }
+            .nav__mobile-menu {
+                display: flex;
+            }
+            .pricing-card--featured {
+                transform: scale(1);
+            }
+            .pricing-card--featured:hover {
+                transform: translateY(-4px);
+            }
+        }
+
+        @media (max-width: 600px) {
+            :root {
+                --nav-height: 60px;
+            }
+            .hero {
+                min-height: 90vh;
+            }
+            .countdown__item {
+                min-width: 60px;
+                padding: 0.9rem 0.8rem;
+            }
+            .countdown__number {
+                font-size: 1.6rem;
+            }
+            .countdown__label {
+                font-size: 0.7rem;
+            }
+            .btn--lg {
+                padding: 0.8rem 1.8rem;
+                font-size: 1rem;
+            }
+            .card {
+                padding: 1.5rem 1.3rem;
+            }
+            .pricing-card {
+                padding: 1.6rem 1.4rem;
+            }
+            .form {
+                padding: 1.4rem;
+            }
+            .whatsapp-float {
+                width: 48px;
+                height: 48px;
+                bottom: 18px;
+                inset-inline-end: 18px;
+            }
+            .whatsapp-float svg {
+                width: 24px;
+                height: 24px;
+            }
+            .whatsapp-float__tooltip {
+                display: none;
+            }
+            .nav__brand {
+                font-size: 0.95rem;
+            }
+            .lang-switch {
+                font-size: 0.7rem;
+                padding: 0.35rem 0.7rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .hero__actions {
+                flex-direction: column;
+                width: 100%;
+            }
+            .hero__actions .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            .countdown {
+                gap: 0.5rem;
+            }
+            .countdown__item {
+                min-width: 50px;
+                padding: 0.7rem 0.5rem;
+            }
+            .countdown__number {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============================================================
+    NAVIGATION
+    ============================================================ -->
+    <nav class="nav" id="navbar" aria-label="Navigation principale">
+        <div class="nav__inner">
+            <a href="#hero" class="nav__brand" aria-label="Accueil">
+                <span class="nav__brand-icon">📖</span>
+                <span data-i18n="navBrand">بالقرآن نهتدي</span>
+            </a>
+            <div class="nav__right">
+                <ul class="nav__links" id="navLinks">
+                    <li><a href="#about" data-i18n="navAbout">عن المحظرة</a></li>
+                    <li><a href="#programs" data-i18n="navPrograms">البرامج</a></li>
+                    <li><a href="#pricing" data-i18n="navPricing">الباقات</a></li>
+                    <li><a href="#contact" data-i18n="navContact">تواصل معنا</a></li>
+                </ul>
+                <a href="https://wa.me/22224760004" target="_blank" rel="noopener" class="nav__cta btn btn--sm" data-i18n="navCta">سجّل الآن</a>
+                <!-- Language Switcher -->
+                <button class="lang-switch" id="langSwitch" aria-label="Changer la langue">
+                    <span class="lang-switch__icon">🌐</span>
+                    <span id="langSwitchLabel">FR</span>
+                </button>
+                <button class="nav__hamburger" id="hamburgerBtn" aria-label="فتح القائمة" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="nav__mobile-menu" id="mobileMenu">
+        <a href="#about" data-i18n="navAbout">عن المحظرة</a>
+        <a href="#programs" data-i18n="navPrograms">البرامج</a>
+        <a href="#pricing" data-i18n="navPricing">الباقات</a>
+        <a href="#contact" data-i18n="navContact">تواصل معنا</a>
+        <a href="https://wa.me/22224760004" target="_blank" rel="noopener" class="nav__cta" data-i18n="navCta">سجّل الآن</a>
+        <button class="lang-switch" id="langSwitchMobile" aria-label="Changer la langue">
+            <span class="lang-switch__icon">🌐</span>
+            <span id="langSwitchLabelMobile">FR</span>
+        </button>
+    </div>
+
+    <!-- ============================================================
+    HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+        <canvas class="hero__particles" id="particlesCanvas" aria-hidden="true"></canvas>
+        <div class="hero__pattern" aria-hidden="true"></div>
+        <div class="hero__content">
+            <span class="hero__badge reveal" data-i18n="heroBadge">🕌 محظرة قرآنية في نواكشوط</span>
+            <h1 class="hero__title reveal reveal--delay-1" id="heroTitle">
+                <span data-i18n="heroTitlePrefix">محظرة</span> <span class="gold-accent" data-i18n="heroTitleAccent">بالقرآن نهتدي</span>
+            </h1>
+            <p class="hero__subtitle reveal reveal--delay-2" data-i18n="heroSubtitle">
+                بقيادة الأستاذة الفاضلة <strong style="color:#f0a83a;">أم محمد</strong> —
+                نعلّم الحروف العربية للأطفال، ونتقن تلاوة القرآن الكريم وتجويده للنساء والأطفال،
+                في بيئة آمنة روحانية بمنطقة عين الطلح، نواكشوط.
+            </p>
+            <div class="hero__actions reveal reveal--delay-3">
+                <a href="https://wa.me/22224760004" target="_blank" rel="noopener" class="btn btn--primary btn--lg" data-i18n="heroCtaPrimary">💬 سجّل عبر الواتساب</a>
+                <a href="#programs" class="btn btn--outline btn--lg" data-i18n="heroCtaSecondary">استكشف البرامج</a>
+            </div>
+        </div>
+        <button class="hero__scroll-indicator" aria-label="Défiler vers le bas" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+            <span>↓</span>
+            <span data-i18n="scrollHint">اكتشف المزيد</span>
+        </button>
+    </section>
+
+    <!-- ============================================================
+    ABOUT SECTION
+    ============================================================ -->
+    <section class="section about geometric-bg" id="about" aria-labelledby="aboutTitle">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__image-wrapper reveal">
+                    <div class="about__image-placeholder">
+                        <div class="icon-circle">🕌</div>
+                        <p data-i18n="aboutImageTitle">محظرة بالقرآن نهتدي</p>
+                        <p style="font-size:0.85rem;opacity:0.7;" data-i18n="aboutImageLocation">عين الطلح، نواكشوط</p>
+                    </div>
+                </div>
+                <div class="about__content reveal reveal--delay-1">
+                    <h2 id="aboutTitle" data-i18n="aboutTitle">بيئة قرآنية متميزة</h2>
+                    <div class="teacher-name">
+                        <span>✦</span> <span data-i18n="aboutTeacher">بإشراف الأستاذة أم محمد</span>
+                    </div>
+                    <p data-i18n="aboutDesc">
+                        نؤمن في <strong>محظرة بالقرآن نهتدي</strong> بأن تعليم القرآن الكريم
+                        هو أساس بناء جيل واعٍ ومتخلق. الأستاذة أم محمد تمتلك خبرة
+                        واسعة في تحفيظ القرآن وتعليم التجويد بأسلوب ميسّر ومحبب،
+                        مع اهتمام خاص بتعليم الحروف العربية للأطفال الصغار بأسلوب مرح وفعّال.
+                    </p>
+                    <ul class="about__features">
+                        <li><span class="check-icon">✓</span><span data-i18n="aboutFeature1">بيئة تعليمية آمنة ومناسبة للنساء والأطفال</span></li>
+                        <li><span class="check-icon">✓</span><span data-i18n="aboutFeature2">منهج متدرج يراعي الفروق الفردية في الحفظ والتلاوة</span></li>
+                        <li><span class="check-icon">✓</span><span data-i18n="aboutFeature3">متابعة شخصية لكل طالب وطالبة لضمان الإتقان</span></li>
+                        <li><span class="check-icon">✓</span><span data-i18n="aboutFeature4">موقع مريح في عين الطلح، نواكشوط - سهل الوصول</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    PROGRAMS SECTION
+    ============================================================ -->
+    <section class="section programs" id="programs" aria-labelledby="programsTitle">
+        <div class="container">
+            <div class="programs__header reveal">
+                <h2 id="programsTitle" data-i18n="programsTitle">برامجنا التعليمية</h2>
+                <p data-i18n="programsDesc">نقدّم برامج متخصصة تناسب مختلف الأعمار والمستويات، بإشراف مباشر من الأستاذة أم محمد.</p>
+            </div>
+            <div class="programs__grid">
+                <div class="card reveal reveal--delay-1">
+                    <span class="card__icon">🔤</span>
+                    <h3 data-i18n="prog1Title">تعليم الحروف العربية</h3>
+                    <p data-i18n="prog1Desc">برنامج مخصص للأطفال الصغار لتعلم الحروف العربية بطريقة ممتعة وتفاعلية، مع تمارين على النطق الصحيح والكتابة الأساسية.</p>
+                    <span class="card__tag" data-i18n="prog1Tag">للأطفال من 4 إلى 7 سنوات</span>
+                </div>
+                <div class="card reveal reveal--delay-2">
+                    <span class="card__icon">📖</span>
+                    <h3 data-i18n="prog2Title">تحفيظ القرآن الكريم</h3>
+                    <p data-i18n="prog2Desc">حلقات تحفيظ متدرجة للأطفال والنساء، مع خطط حفظ يومية ومتابعة دقيقة لضمان تثبيت الآيات وجودة الحفظ.</p>
+                    <span class="card__tag" data-i18n="prog2Tag">للأطفال والنساء - جميع المستويات</span>
+                </div>
+                <div class="card reveal reveal--delay-3">
+                    <span class="card__icon">🎙️</span>
+                    <h3 data-i18n="prog3Title">تجويد وتلاوة</h3>
+                    <p data-i18n="prog3Desc">دروس متخصصة في أحكام التجويد ومخارج الحروف، مع تدريب عملي على التلاوة الصحيحة وتحسين الأداء الصوتي.</p>
+                    <span class="card__tag" data-i18n="prog3Tag">للنساء - مستوى متقدم</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    PRICING SECTION
+    ============================================================ -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricingTitle">
+        <div class="container">
+            <div class="pricing__header reveal">
+                <h2 id="pricingTitle" data-i18n="pricingTitle">باقات التسجيل</h2>
+                <p style="color:var(--color-text-light);" data-i18n="pricingDesc">اختر الباقة المناسبة وابدأ رحلة القرآن المباركة</p>
+            </div>
+            <div class="pricing__grid">
+                <div class="pricing-card reveal reveal--delay-1">
+                    <div class="pricing-card__icon">🌟</div>
+                    <h3 data-i18n="pkg1Title">باقة الحروف العربية</h3>
+                    <p class="pricing-card__age" data-i18n="pkg1Age">للأطفال 4 - 7 سنوات</p>
+                    <div class="pricing-card__value" data-i18n="pkg1Value">حصص أسبوعية منتظمة</div>
+                    <ul>
+                        <li data-i18n="pkg1Li1">تعليم الحروف الهجائية كاملة</li>
+                        <li data-i18n="pkg1Li2">تمارين النطق والكتابة</li>
+                        <li data-i18n="pkg1Li3">أنشطة تفاعلية ومرحة</li>
+                        <li data-i18n="pkg1Li4">متابعة فردية لكل طفل</li>
+                    </ul>
+                    <a href="https://wa.me/22224760004" target="_blank" rel="noopener" class="btn btn--primary btn--sm" data-i18n="pkgCta">استفسر الآن</a>
+                </div>
+                <div class="pricing-card pricing-card--featured reveal reveal--delay-2" data-badge="الأكثر طلباً">
+                    <div class="pricing-card__icon">🏆</div>
+                    <h3 data-i18n="pkg2Title">باقة الحفظ المتكامل</h3>
+                    <p class="pricing-card__age" data-i18n="pkg2Age">للنساء والأطفال</p>
+                    <div class="pricing-card__value" data-i18n="pkg2Value">الأكثر قيمة وإقبالاً</div>
+                    <ul>
+                        <li data-i18n="pkg2Li1">خطة حفظ يومية منظمة</li>
+                        <li data-i18n="pkg2Li2">مراجعة دورية وتثبيت</li>
+                        <li data-i18n="pkg2Li3">دروس تجويد تطبيقية</li>
+                        <li data-i18n="pkg2Li4">متابعة شهرية للتقدم</li>
+                        <li data-i18n="pkg2Li5">شهادة إتمام عند الإنجاز</li>
+                    </ul>
+                    <a href="https://wa.me/22224760004" target="_blank" rel="noopener" class="btn btn--primary btn--sm" data-i18n="pkgCtaFeatured">سجّل الآن</a>
+                </div>
+                <div class="pricing-card reveal reveal--delay-3">
+                    <div class="pricing-card__icon">🎓</div>
+                    <h3 data-i18n="pkg3Title">باقة التجويد المتقدمة</h3>
+                    <p class="pricing-card__age" data-i18n="pkg3Age">للنساء - المستوى المتقدم</p>
+                    <div class="pricing-card__value" data-i18n="pkg3Value">إتقان تام للتلاوة</div>
+                    <ul>
+                        <li data-i18n="pkg3Li1">أحكام التجويد كاملة</li>
+                        <li data-i18n="pkg3Li2">مخارج الحروف وصفاتها</li>
+                        <li data-i18n="pkg3Li3">تدريب صوتي مكثف</li>
+                        <li data-i18n="pkg3Li4">إجازة عند الإتقان</li>
+                    </ul>
+                    <a href="https://wa.me/22224760004" target="_blank" rel="noopener" class="btn btn--primary btn--sm" data-i18n="pkgCta">استفسر الآن</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    URGENCY / COUNTDOWN
+    ============================================================ -->
+    <section class="section urgency" id="urgency" aria-labelledby="urgencyTitle">
+        <div class="urgency__inner container reveal">
+            <h2 id="urgencyTitle" data-i18n="urgencyTitle">⏳ بادر بالتسجيل قبل انتهاء المقاعد</h2>
+            <p data-i18n="urgencyDesc">ينتهي التسجيل للفصل القادم قريباً — الأماكن محدودة لضمان جودة التعليم والمتابعة الفردية</p>
+            <div class="countdown" id="countdown" aria-live="polite">
+                <div class="countdown__item">
+                    <span class="countdown__number" id="countdownDays">00</span>
+                    <span class="countdown__label" data-i18n="countdownDays">يوم</span>
+                </div>
+                <div class="countdown__item">
+                    <span class="countdown__number" id="countdownHours">00</span>
+                    <span class="countdown__label" data-i18n="countdownHours">ساعة</span>
+                </div>
+                <div class="countdown__item">
+                    <span class="countdown__number" id="countdownMinutes">00</span>
+                    <span class="countdown__label" data-i18n="countdownMinutes">دقيقة</span>
+                </div>
+                <div class="countdown__item">
+                    <span class="countdown__number" id="countdownSeconds">00</span>
+                    <span class="countdown__label" data-i18n="countdownSeconds">ثانية</span>
+                </div>
+            </div>
+            <div class="urgency__badge" data-i18n="urgencyBadge">⚠️ تنبيه: عدد المقاعد المتبقية محدود جداً لهذا الفصل</div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    CONTACT SECTION
+    ============================================================ -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+        <div class="container">
+            <div class="contact__grid">
+                <div class="contact__info reveal">
+                    <h2 id="contactTitle" data-i18n="contactTitle">تواصل معنا</h2>
+                    <p style="margin-bottom:1.2rem;" data-i18n="contactDesc">يسعدنا الرد على استفساراتكم. يمكنكم التواصل المباشر عبر الواتساب أو ملء النموذج وسنعاود الاتصال بكم في أقرب وقت.</p>
+                    <div class="location"><span>📍</span><strong data-i18n="contactLocation">عين الطلح، نواكشوط - موريتانيا</strong></div>
+                    <div class="location" style="margin-bottom:1rem;"><span>📞</span><strong>+222 24760004</strong></div>
+                    <a href="https://wa.me/22224760004" target="_blank" rel="noopener" class="btn btn--primary" style="margin-top:0.5rem;" data-i18n="contactWhatsapp">💬 محادثة مباشرة عبر الواتساب</a>
+                </div>
+                <div class="reveal reveal--delay-1">
+                    <form class="form" id="contactForm" novalidate>
+                        <div class="form__group">
+                            <label for="fullName" data-i18n="formNameLabel">الاسم الكامل *</label>
+                            <input type="text" id="fullName" name="fullName" data-i18n-placeholder="formNamePlaceholder" placeholder="أدخل اسمك الكامل" required>
+                            <span class="form__error-msg" id="fullNameError" data-i18n="formNameError">يرجى إدخال الاسم الكامل (3 أحرف على الأقل)</span>
+                        </div>
+                        <div class="form__group">
+                            <label for="phoneNumber" data-i18n="formPhoneLabel">رقم الهاتف *</label>
+                            <input type="tel" id="phoneNumber" name="phoneNumber" data-i18n-placeholder="formPhonePlaceholder" placeholder="مثال: 222XXXXXXXX" required dir="ltr">
+                            <span class="form__error-msg" id="phoneNumberError" data-i18n="formPhoneError">يرجى إدخال رقم هاتف صحيح (8 أرقام على الأقل)</span>
+                        </div>
+                        <div class="form__group">
+                            <label for="programSelect" data-i18n="formProgramLabel">البرنامج المهتم به *</label>
+                            <select id="programSelect" name="programSelect" required>
+                                <option value="" data-i18n="formProgramDefault">-- اختر البرنامج --</option>
+                                <option value="الحروف العربية" data-i18n="formProgramOpt1">باقة الحروف العربية (للأطفال)</option>
+                                <option value="الحفظ المتكامل" data-i18n="formProgramOpt2">باقة الحفظ المتكامل</option>
+                                <option value="التجويد المتقدمة" data-i18n="formProgramOpt3">باقة التجويد المتقدمة (للنساء)</option>
+                                <option value="استفسار عام" data-i18n="formProgramOpt4">استفسار عام</option>
+                            </select>
+                            <span class="form__error-msg" id="programSelectError" data-i18n="formProgramError">يرجى اختيار البرنامج</span>
+                        </div>
+                        <div class="form__group">
+                            <label for="message" data-i18n="formMsgLabel">رسالتك (اختياري)</label>
+                            <textarea id="message" name="message" rows="3" data-i18n-placeholder="formMsgPlaceholder" placeholder="اكتب رسالتك أو استفسارك هنا..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary" data-i18n="formSubmit">📩 إرسال الطلب</button>
+                    </form>
+                    <div class="form__success" id="formSuccess" data-i18n="formSuccessMsg">✅ تم استلام طلبك بنجاح! سنتواصل معك قريباً عبر الواتساب.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    FOOTER
+    ============================================================ -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__brand">📖 <span data-i18n="footerBrand">محظرة بالقرآن نهتدي</span></p>
+            <p data-i18n="footerDesc">بإشراف <strong>الأستاذة أم محمد</strong> — عين الطلح، نواكشوط، موريتانيا</p>
+            <p style="margin-top:0.5rem;font-size:0.8rem;opacity:0.6;" data-i18n="footerRights">جميع الحقوق محفوظة</p>
+            <p style="font-size:0.75rem;opacity:0.5;">&copy; <span id="currentYear"></span></p>
+        </div>
+    </footer>
+
+    <!-- ============================================================
+    FLOATING WHATSAPP BUTTON
+    ============================================================ -->
+    <a href="https://wa.me/22224760004" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contact WhatsApp" title="Contactez-nous sur WhatsApp">
+        <span class="whatsapp-float__tooltip" data-i18n="whatsappTooltip">تواصل معنا</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- ============================================================
+    JAVASCRIPT
+    ============================================================ -->
+    <script>
+        (function() {
+            // =====================================================
+            // 0. TRANSLATION DICTIONARY
+            // =====================================================
+            const translations = {
+                ar: {
+                    navBrand: 'بالقرآن نهتدي',
+                    navAbout: 'عن المحظرة',
+                    navPrograms: 'البرامج',
+                    navPricing: 'الباقات',
+                    navContact: 'تواصل معنا',
+                    navCta: 'سجّل الآن',
+                    heroBadge: '🕌 محظرة قرآنية في نواكشوط',
+                    heroTitlePrefix: 'محظرة',
+                    heroTitleAccent: 'بالقرآن نهتدي',
+                    heroSubtitle: 'بقيادة الأستاذة الفاضلة <strong style="color:#f0a83a;">أم محمد</strong> — نعلّم الحروف العربية للأطفال، ونتقن تلاوة القرآن الكريم وتجويده للنساء والأطفال، في بيئة آمنة روحانية بمنطقة عين الطلح، نواكشوط.',
+                    heroCtaPrimary: '💬 سجّل عبر الواتساب',
+                    heroCtaSecondary: 'استكشف البرامج',
+                    scrollHint: 'اكتشف المزيد',
+                    aboutImageTitle: 'محظرة بالقرآن نهتدي',
+                    aboutImageLocation: 'عين الطلح، نواكشوط',
+                    aboutTitle: 'بيئة قرآنية متميزة',
+                    aboutTeacher: 'بإشراف الأستاذة أم محمد',
+                    aboutDesc: 'نؤمن في <strong>محظرة بالقرآن نهتدي</strong> بأن تعليم القرآن الكريم هو أساس بناء جيل واعٍ ومتخلق. الأستاذة أم محمد تمتلك خبرة واسعة في تحفيظ القرآن وتعليم التجويد بأسلوب ميسّر ومحبب، مع اهتمام خاص بتعليم الحروف العربية للأطفال الصغار بأسلوب مرح وفعّال.',
+                    aboutFeature1: 'بيئة تعليمية آمنة ومناسبة للنساء والأطفال',
+                    aboutFeature2: 'منهج متدرج يراعي الفروق الفردية في الحفظ والتلاوة',
+                    aboutFeature3: 'متابعة شخصية لكل طالب وطالبة لضمان الإتقان',
+                    aboutFeature4: 'موقع مريح في عين الطلح، نواكشوط - سهل الوصول',
+                    programsTitle: 'برامجنا التعليمية',
+                    programsDesc: 'نقدّم برامج متخصصة تناسب مختلف الأعمار والمستويات، بإشراف مباشر من الأستاذة أم محمد.',
+                    prog1Title: 'تعليم الحروف العربية',
+                    prog1Desc: 'برنامج مخصص للأطفال الصغار لتعلم الحروف العربية بطريقة ممتعة وتفاعلية، مع تمارين على النطق الصحيح والكتابة الأساسية.',
+                    prog1Tag: 'للأطفال من 4 إلى 7 سنوات',
+                    prog2Title: 'تحفيظ القرآن الكريم',
+                    prog2Desc: 'حلقات تحفيظ متدرجة للأطفال والنساء، مع خطط حفظ يومية ومتابعة دقيقة لضمان تثبيت الآيات وجودة الحفظ.',
+                    prog2Tag: 'للأطفال والنساء - جميع المستويات',
+                    prog3Title: 'تجويد وتلاوة',
+                    prog3Desc: 'دروس متخصصة في أحكام التجويد ومخارج الحروف، مع تدريب عملي على التلاوة الصحيحة وتحسين الأداء الصوتي.',
+                    prog3Tag: 'للنساء - مستوى متقدم',
+                    pricingTitle: 'باقات التسجيل',
+                    pricingDesc: 'اختر الباقة المناسبة وابدأ رحلة القرآن المباركة',
+                    pkg1Title: 'باقة الحروف العربية',
+                    pkg1Age: 'للأطفال 4 - 7 سنوات',
+                    pkg1Value: 'حصص أسبوعية منتظمة',
+                    pkg1Li1: 'تعليم الحروف الهجائية كاملة',
+                    pkg1Li2: 'تمارين النطق والكتابة',
+                    pkg1Li3: 'أنشطة تفاعلية ومرحة',
+                    pkg1Li4: 'متابعة فردية لكل طفل',
+                    pkg2Title: 'باقة الحفظ المتكامل',
+                    pkg2Age: 'للنساء والأطفال',
+                    pkg2Value: 'الأكثر قيمة وإقبالاً',
+                    pkg2Li1: 'خطة حفظ يومية منظمة',
+                    pkg2Li2: 'مراجعة دورية وتثبيت',
+                    pkg2Li3: 'دروس تجويد تطبيقية',
+                    pkg2Li4: 'متابعة شهرية للتقدم',
+                    pkg2Li5: 'شهادة إتمام عند الإنجاز',
+                    pkg3Title: 'باقة التجويد المتقدمة',
+                    pkg3Age: 'للنساء - المستوى المتقدم',
+                    pkg3Value: 'إتقان تام للتلاوة',
+                    pkg3Li1: 'أحكام التجويد كاملة',
+                    pkg3Li2: 'مخارج الحروف وصفاتها',
+                    pkg3Li3: 'تدريب صوتي مكثف',
+                    pkg3Li4: 'إجازة عند الإتقان',
+                    pkgCta: 'استفسر الآن',
+                    pkgCtaFeatured: 'سجّل الآن',
+                    urgencyTitle: '⏳ بادر بالتسجيل قبل انتهاء المقاعد',
+                    urgencyDesc: 'ينتهي التسجيل للفصل القادم قريباً — الأماكن محدودة لضمان جودة التعليم والمتابعة الفردية',
+                    countdownDays: 'يوم',
+                    countdownHours: 'ساعة',
+                    countdownMinutes: 'دقيقة',
+                    countdownSeconds: 'ثانية',
+                    urgencyBadge: '⚠️ تنبيه: عدد المقاعد المتبقية محدود جداً لهذا الفصل',
+                    contactTitle: 'تواصل معنا',
+                    contactDesc: 'يسعدنا الرد على استفساراتكم. يمكنكم التواصل المباشر عبر الواتساب أو ملء النموذج وسنعاود الاتصال بكم في أقرب وقت.',
+                    contactLocation: 'عين الطلح، نواكشوط - موريتانيا',
+                    contactWhatsapp: '💬 محادثة مباشرة عبر الواتساب',
+                    formNameLabel: 'الاسم الكامل *',
+                    formNamePlaceholder: 'أدخل اسمك الكامل',
+                    formNameError: 'يرجى إدخال الاسم الكامل (3 أحرف على الأقل)',
+                    formPhoneLabel: 'رقم الهاتف *',
+                    formPhonePlaceholder: 'مثال: 222XXXXXXXX',
+                    formPhoneError: 'يرجى إدخال رقم هاتف صحيح (8 أرقام على الأقل)',
+                    formProgramLabel: 'البرنامج المهتم به *',
+                    formProgramDefault: '-- اختر البرنامج --',
+                    formProgramOpt1: 'باقة الحروف العربية (للأطفال)',
+                    formProgramOpt2: 'باقة الحفظ المتكامل',
+                    formProgramOpt3: 'باقة التجويد المتقدمة (للنساء)',
+                    formProgramOpt4: 'استفسار عام',
+                    formProgramError: 'يرجى اختيار البرنامج',
+                    formMsgLabel: 'رسالتك (اختياري)',
+                    formMsgPlaceholder: 'اكتب رسالتك أو استفسارك هنا...',
+                    formSubmit: '📩 إرسال الطلب',
+                    formSuccessMsg: '✅ تم استلام طلبك بنجاح! سنتواصل معك قريباً عبر الواتساب.',
+                    footerBrand: 'محظرة بالقرآن نهتدي',
+                    footerDesc: 'بإشراف <strong>الأستاذة أم محمد</strong> — عين الطلح، نواكشوط، موريتانيا',
+                    footerRights: 'جميع الحقوق محفوظة',
+                    whatsappTooltip: 'تواصل معنا',
+                    featuredBadge: 'الأكثر طلباً',
+                },
+                fr: {
+                    navBrand: 'Par le Coran Nous Sommes Guidés',
+                    navAbout: 'À propos',
+                    navPrograms: 'Programmes',
+                    navPricing: 'Forfaits',
+                    navContact: 'Contact',
+                    navCta: 'Inscrivez-vous',
+                    heroBadge: '🕌 Mahdharah Coranique à Nouakchott',
+                    heroTitlePrefix: 'Mahdharah',
+                    heroTitleAccent: 'Par le Coran Nous Sommes Guidés',
+                    heroSubtitle: 'Sous la direction de l\'éminente <strong style="color:#f0a83a;">Ustaza Oum Mohamed</strong> — Nous enseignons l\'alphabet arabe aux enfants et perfectionnons la récitation du Saint Coran et le Tajweed pour les femmes et les enfants, dans un environnement sûr et spirituel à Ayn Al-Talh, Nouakchott.',
+                    heroCtaPrimary: '💬 Inscrivez-vous via WhatsApp',
+                    heroCtaSecondary: 'Découvrir les programmes',
+                    scrollHint: 'En savoir plus',
+                    aboutImageTitle: 'Mahdharah Par le Coran Nous Sommes Guidés',
+                    aboutImageLocation: 'Ayn Al-Talh, Nouakchott',
+                    aboutTitle: 'Un Environnement Coranique d\'Excellence',
+                    aboutTeacher: 'Sous la direction d\'Ustaza Oum Mohamed',
+                    aboutDesc: 'Nous croyons à <strong>Mahdharah Par le Coran Nous Sommes Guidés</strong> que l\'enseignement du Saint Coran est le fondement pour bâtir une génération consciente et vertueuse. Ustaza Oum Mohamed possède une vaste expérience dans la mémorisation du Coran et l\'enseignement du Tajweed avec une méthode douce et accessible, avec une attention particulière à l\'apprentissage de l\'alphabet arabe pour les jeunes enfants de manière ludique et efficace.',
+                    aboutFeature1: 'Un environnement éducatif sûr et adapté aux femmes et aux enfants',
+                    aboutFeature2: 'Un programme progressif tenant compte des différences individuelles',
+                    aboutFeature3: 'Un suivi personnalisé pour chaque élève afin de garantir la maîtrise',
+                    aboutFeature4: 'Emplacement pratique à Ayn Al-Talh, Nouakchott - facile d\'accès',
+                    programsTitle: 'Nos Programmes Éducatifs',
+                    programsDesc: 'Nous proposons des programmes spécialisés adaptés à tous les âges et niveaux, sous la supervision directe d\'Ustaza Oum Mohamed.',
+                    prog1Title: 'Apprentissage de l\'Alphabet Arabe',
+                    prog1Desc: 'Un programme dédié aux jeunes enfants pour apprendre l\'alphabet arabe de manière ludique et interactive, avec des exercices de prononciation correcte et d\'écriture de base.',
+                    prog1Tag: 'Pour les enfants de 4 à 7 ans',
+                    prog2Title: 'Mémorisation du Saint Coran',
+                    prog2Desc: 'Des cercles de mémorisation progressifs pour enfants et femmes, avec des plans quotidiens de mémorisation et un suivi précis pour assurer la consolidation des versets.',
+                    prog2Tag: 'Pour enfants et femmes - Tous niveaux',
+                    prog3Title: 'Tajweed et Récitation',
+                    prog3Desc: 'Des cours spécialisés sur les règles du Tajweed et les points d\'articulation, avec une pratique concrète de la récitation correcte et l\'amélioration de la performance vocale.',
+                    prog3Tag: 'Pour femmes - Niveau avancé',
+                    pricingTitle: 'Nos Forfaits d\'Inscription',
+                    pricingDesc: 'Choisissez le forfait qui vous convient et commencez votre voyage béni avec le Coran',
+                    pkg1Title: 'Forfait Alphabet Arabe',
+                    pkg1Age: 'Enfants 4 - 7 ans',
+                    pkg1Value: 'Séances hebdomadaires régulières',
+                    pkg1Li1: 'Apprentissage complet de l\'alphabet',
+                    pkg1Li2: 'Exercices de prononciation et d\'écriture',
+                    pkg1Li3: 'Activités interactives et ludiques',
+                    pkg1Li4: 'Suivi individuel pour chaque enfant',
+                    pkg2Title: 'Forfait Mémorisation Intégrale',
+                    pkg2Age: 'Femmes et enfants',
+                    pkg2Value: 'Le plus populaire et le plus complet',
+                    pkg2Li1: 'Plan de mémorisation quotidien structuré',
+                    pkg2Li2: 'Révision périodique et consolidation',
+                    pkg2Li3: 'Cours pratiques de Tajweed',
+                    pkg2Li4: 'Suivi mensuel des progrès',
+                    pkg2Li5: 'Certificat d\'achèvement à la fin',
+                    pkg3Title: 'Forfait Tajweed Avancé',
+                    pkg3Age: 'Femmes - Niveau avancé',
+                    pkg3Value: 'Maîtrise complète de la récitation',
+                    pkg3Li1: 'Règles complètes du Tajweed',
+                    pkg3Li2: 'Points d\'articulation et caractéristiques',
+                    pkg3Li3: 'Entraînement vocal intensif',
+                    pkg3Li4: 'Ijaza (certification) à la maîtrise',
+                    pkgCta: 'Demander des infos',
+                    pkgCtaFeatured: 'S\'inscrire maintenant',
+                    urgencyTitle: '⏳ Inscrivez-vous avant la fin des places',
+                    urgencyDesc: 'Les inscriptions pour le prochain semestre se terminent bientôt — les places sont limitées pour garantir la qualité de l\'enseignement et le suivi individuel',
+                    countdownDays: 'Jours',
+                    countdownHours: 'Heures',
+                    countdownMinutes: 'Minutes',
+                    countdownSeconds: 'Secondes',
+                    urgencyBadge: '⚠️ Attention : places restantes très limitées pour ce semestre',
+                    contactTitle: 'Contactez-nous',
+                    contactDesc: 'Nous serons ravis de répondre à vos questions. Vous pouvez nous contacter directement via WhatsApp ou remplir le formulaire et nous vous rappellerons dans les plus brefs délais.',
+                    contactLocation: 'Ayn Al-Talh, Nouakchott - Mauritanie',
+                    contactWhatsapp: '💬 Discussion directe via WhatsApp',
+                    formNameLabel: 'Nom complet *',
+                    formNamePlaceholder: 'Entrez votre nom complet',
+                    formNameError: 'Veuillez entrer un nom complet (3 caractères minimum)',
+                    formPhoneLabel: 'Numéro de téléphone *',
+                    formPhonePlaceholder: 'Ex: 222XXXXXXXX',
+                    formPhoneError: 'Veuillez entrer un numéro valide (8 chiffres minimum)',
+                    formProgramLabel: 'Programme souhaité *',
+                    formProgramDefault: '-- Choisir le programme --',
+                    formProgramOpt1: 'Forfait Alphabet Arabe (Enfants)',
+                    formProgramOpt2: 'Forfait Mémorisation Intégrale',
+                    formProgramOpt3: 'Forfait Tajweed Avancé (Femmes)',
+                    formProgramOpt4: 'Demande générale',
+                    formProgramError: 'Veuillez choisir un programme',
+                    formMsgLabel: 'Votre message (optionnel)',
+                    formMsgPlaceholder: 'Écrivez votre message ou question ici...',
+                    formSubmit: '📩 Envoyer la demande',
+                    formSuccessMsg: '✅ Votre demande a été reçue avec succès ! Nous vous contacterons bientôt via WhatsApp.',
+                    footerBrand: 'Mahdharah Par le Coran Nous Sommes Guidés',
+                    footerDesc: 'Sous la direction d\'<strong>Ustaza Oum Mohamed</strong> — Ayn Al-Talh, Nouakchott, Mauritanie',
+                    footerRights: 'Tous droits réservés',
+                    whatsappTooltip: 'Contactez-nous',
+                    featuredBadge: 'Le plus demandé',
+                }
+            };
+
+            // =====================================================
+            // 1. LANGUAGE MANAGEMENT
+            // =====================================================
+            let currentLang = 'ar';
+
+            function getSavedLang() {
+                try {
+                    return localStorage.getItem('mahdharah_lang') || null;
+                } catch (e) {
+                    return null;
+                }
+            }
+
+            function saveLang(lang) {
+                try {
+                    localStorage.setItem('mahdharah_lang', lang);
+                } catch (e) { /* ignore */ }
+            }
+
+            function detectInitialLang() {
+                const saved = getSavedLang();
+                if (saved === 'ar' || saved === 'fr') return saved;
+                // Detect from browser
+                if (navigator.language && navigator.language.startsWith('fr')) return 'fr';
+                return 'ar';
+            }
+
+            function applyLanguage(lang) {
+                currentLang = lang;
+                const dict = translations[lang];
+                const htmlEl = document.documentElement;
+
+                // Update dir and lang attributes
+                if (lang === 'ar') {
+                    htmlEl.setAttribute('dir', 'rtl');
+                    htmlEl.setAttribute('lang', 'ar');
+                } else {
+                    htmlEl.setAttribute('dir', 'ltr');
+                    htmlEl.setAttribute('lang', 'fr');
+                }
+
+                // Update all elements with data-i18n
+                document.querySelectorAll('[data-i18n]').forEach(el => {
+                    const key = el.getAttribute('data-i18n');
+                    if (dict[key]) {
+                        // For elements that may contain HTML (like heroSubtitle)
+                        if (key === 'heroSubtitle' || key === 'aboutDesc' || key === 'footerDesc') {
+                            el.innerHTML = dict[key];
+                        } else {
+                            el.textContent = dict[key];
+                        }
+                    }
+                });
+
+                // Update placeholders
+                document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                    const key = el.getAttribute('data-i18n-placeholder');
+                    if (dict[key]) {
+                        el.setAttribute('placeholder', dict[key]);
+                    }
+                });
+
+                // Update featured badge
+                const featuredCard = document.querySelector('.pricing-card--featured');
+                if (featuredCard && dict.featuredBadge) {
+                    featuredCard.setAttribute('data-badge', dict.featuredBadge);
+                }
+
+                // Update lang switch buttons
+                const switchLabel = lang === 'ar' ? 'FR' : 'AR';
+                document.querySelectorAll('#langSwitchLabel, #langSwitchLabelMobile').forEach(el => {
+                    el.textContent = switchLabel;
+                });
+
+                // Update WhatsApp tooltip
+                const tooltip = document.querySelector('.whatsapp-float__tooltip');
+                if (tooltip && dict.whatsappTooltip) {
+                    tooltip.textContent = dict.whatsappTooltip;
+                }
+
+                // Update page title
+                if (lang === 'fr') {
+                    document.title =
+                        'Mahdharah Par le Coran Nous Sommes Guidés | Ustaza Oum Mohamed';
+                    document.querySelector('meta[name="description"]')?.setAttribute('content',
+                        'Mahdharah coranique spécialisée dans l\'enseignement de l\'alphabet arabe pour enfants, la mémorisation du Coran et le Tajweed pour femmes et enfants à Ayn Al-Talh, Nouakchott - Dirigée par Ustaza Oum Mohamed.'
+                        );
+                } else {
+                    document.title = 'محظرة بالقرآن نهتدي | الأستاذة أم محمد';
+                    document.querySelector('meta[name="description"]')?.setAttribute('content',
+                        'محظرة قرآنية متخصصة في تعليم الحروف العربية للأطفال، وتحفيظ القرآن الكريم وتجويده للنساء والأطفال في عين الطلح، نواكشوط - بقيادة الأستاذة أم محمد.'
+                        );
+                }
+
+                saveLang(lang);
+            }
+
+            function toggleLanguage() {
+                const newLang = currentLang === 'ar' ? 'fr' : 'ar';
+                applyLanguage(newLang);
+                // Re-trigger reveal observer for newly visible elements
+                revealElements.forEach(el => revealObserver.unobserve(el));
+                revealElements.forEach(el => revealObserver.observe(el));
+            }
+
+            // Initialize language
+            const initialLang = detectInitialLang();
+            applyLanguage(initialLang);
+
+            // Language switcher event listeners
+            document.getElementById('langSwitch').addEventListener('click', toggleLanguage);
+            document.getElementById('langSwitchMobile').addEventListener('click', () => {
+                toggleLanguage();
+                closeMenu();
+            });
+
+            // =====================================================
+            // 2. FLOATING LIGHT PARTICLES
+            // =====================================================
+            const canvas = document.getElementById('particlesCanvas');
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+            let animationId;
+            let canvasWidth, canvasHeight;
+
+            function resizeCanvas() {
+                const hero = document.querySelector('.hero');
+                canvasWidth = hero.offsetWidth;
+                canvasHeight = hero.offsetHeight;
+                canvas.width = canvasWidth;
+                canvas.height = canvasHeight;
+            }
+
+            class Particle {
+                constructor() {
+                    this.reset();
+                    this.y = Math.random() * canvasHeight;
+                }
+                reset() {
+                    this.x = Math.random() * canvasWidth;
+                    this.y = canvasHeight + Math.random() * 100;
+                    this.size = Math.random() * 2.5 + 1;
+                    this.speedY = Math.random() * 0.6 + 0.25;
+                    this.speedX = (Math.random() - 0.5) * 0.3;
+                    this.opacity = Math.random() * 0.7 + 0.2;
+                    this.twinkleSpeed = Math.random() * 0.02 + 0.005;
+                    this.twinkleOffset = Math.random() * Math.PI * 2;
+                    this.hue = Math.random() < 0.7 ? 38 : 45;
+                }
+                update() {
+                    this.y -= this.speedY;
+                    this.x += this.speedX;
+                    this.currentOpacity = this.opacity + Math.sin(Date.now() * this.twinkleSpeed + this
+                        .twinkleOffset) * 0.2;
+                    this.currentOpacity = Math.max(0.05, Math.min(0.9, this.currentOpacity));
+                    if (this.y < -20 || this.x < -20 || this.x > canvasWidth + 20) {
+                        this.reset();
+                        this.y = canvasHeight + Math.random() * 40;
+                    }
+                }
+                draw(ctx) {
+                    ctx.save();
+                    ctx.globalAlpha = this.currentOpacity;
+                    const gradient = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, this.size * 4);
+                    gradient.addColorStop(0, `hsla(${this.hue}, 85%, 65%, 1)`);
+                    gradient.addColorStop(0.3, `hsla(${this.hue}, 75%, 55%, 0.6)`);
+                    gradient.addColorStop(1, `hsla(${this.hue}, 60%, 40%, 0)`);
+                    ctx.fillStyle = gradient;
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size * 4, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.fillStyle = `hsla(${this.hue}, 90%, 75%, ${this.currentOpacity + 0.2})`;
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                }
+            }
+
+            function initParticles() {
+                resizeCanvas();
+                const particleCount = Math.min(Math.floor((canvasWidth * canvasHeight) / 18000), 100);
+                particles = [];
+                for (let i = 0; i < particleCount; i++) {
+                    particles.push(new Particle());
+                }
+            }
+
+            function animateParticles() {
+                ctx.clearRect(0, 0, canvasWidth, canvasHeight);
+                particles.forEach(p => {
+                    p.update();
+                    p.draw(ctx);
+                });
+                animationId = requestAnimationFrame(animateParticles);
+            }
+
+            function handleParticleResize() {
+                resizeCanvas();
+                const newCount = Math.min(Math.floor((canvasWidth * canvasHeight) / 18000), 100);
+                while (particles.length < newCount) particles.push(new Particle());
+                while (particles.length > newCount && particles.length > 20) particles.pop();
+            }
+
+            initParticles();
+            animateParticles();
+            window.addEventListener('resize', handleParticleResize);
+
+            // =====================================================
+            // 3. REVEAL ON SCROLL
+            // =====================================================
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('reveal--visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { root: null, rootMargin: '0px 0px -60px 0px', threshold: 0.12 });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // =====================================================
+            // 4. COUNTDOWN TIMER
+            // =====================================================
+            const countdownTarget = new Date('2026-07-28T23:59:59').getTime();
+
+            function updateCountdown() {
+                const now = Date.now();
+                let distance = countdownTarget - now;
+                if (distance < 0) {
+                    const resetDate = new Date();
+                    resetDate.setDate(resetDate.getDate() + 30);
+                    resetDate.setHours(23, 59, 59, 0);
+                    distance = resetDate.getTime() - now;
+                }
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                document.getElementById('countdownDays').textContent = String(days).padStart(2, '0');
+                document.getElementById('countdownHours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('countdownMinutes').textContent = String(minutes).padStart(2, '0');
+                document.getElementById('countdownSeconds').textContent = String(seconds).padStart(2, '0');
+            }
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // =====================================================
+            // 5. NAVIGATION SCROLL EFFECT
+            // =====================================================
+            const navbar = document.getElementById('navbar');
+
+            function handleNavScroll() {
+                if (window.scrollY > 30) {
+                    navbar.classList.add('nav--scrolled');
+                } else {
+                    navbar.classList.remove('nav--scrolled');
+                }
+            }
+            window.addEventListener('scroll', handleNavScroll, { passive: true });
+            handleNavScroll();
+
+            // =====================================================
+            // 6. MOBILE MENU
+            // =====================================================
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            let menuOpen = false;
+
+            function openMenu() {
+                menuOpen = true;
+                hamburgerBtn.classList.add('nav__hamburger--open');
+                mobileMenu.classList.add('nav__mobile-menu--open');
+                hamburgerBtn.setAttribute('aria-label', currentLang === 'fr' ? 'Fermer le menu' :
+                    'إغلاق القائمة');
+                hamburgerBtn.setAttribute('aria-expanded', 'true');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeMenu() {
+                menuOpen = false;
+                hamburgerBtn.classList.remove('nav__hamburger--open');
+                mobileMenu.classList.remove('nav__mobile-menu--open');
+                hamburgerBtn.setAttribute('aria-label', currentLang === 'fr' ? 'Ouvrir le menu' :
+                    'فتح القائمة');
+                hamburgerBtn.setAttribute('aria-expanded', 'false');
+                document.body.style.overflow = '';
+            }
+
+            hamburgerBtn.addEventListener('click', () => {
+                menuOpen ? closeMenu() : openMenu();
+            });
+
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => closeMenu());
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && menuOpen) {
+                    closeMenu();
+                    hamburgerBtn.focus();
+                }
+            });
+
+            // =====================================================
+            // 7. CONTACT FORM VALIDATION
+            // =====================================================
+            const contactForm = document.getElementById('contactForm');
+            const formSuccess = document.getElementById('formSuccess');
+            const fullNameInput = document.getElementById('fullName');
+            const phoneNumberInput = document.getElementById('phoneNumber');
+            const programSelect = document.getElementById('programSelect');
+            const fullNameError = document.getElementById('fullNameError');
+            const phoneNumberError = document.getElementById('phoneNumberError');
+            const programSelectError = document.getElementById('programSelectError');
+
+            function showError(input, errorEl) {
+                input.classList.add('error');
+                errorEl.classList.add('form__error-msg--visible');
+            }
+
+            function clearError(input, errorEl) {
+                input.classList.remove('error');
+                errorEl.classList.remove('form__error-msg--visible');
+            }
+
+            function validateFullName() {
+                const value = fullNameInput.value.trim();
+                if (value.length < 3) {
+                    showError(fullNameInput, fullNameError);
+                    return false;
+                }
+                clearError(fullNameInput, fullNameError);
+                return true;
+            }
+
+            function validatePhoneNumber() {
+                const value = phoneNumberInput.value.trim().replace(/[\s\-()]/g, '');
+                if (value.length < 8 || !/^[\d+]+$/.test(value)) {
+                    showError(phoneNumberInput, phoneNumberError);
+                    return false;
+                }
+                clearError(phoneNumberInput, phoneNumberError);
+                return true;
+            }
+
+            function validateProgramSelect() {
+                if (!programSelect.value) {
+                    showError(programSelect, programSelectError);
+                    return false;
+                }
+                clearError(programSelect, programSelectError);
+                return true;
+            }
+
+            fullNameInput.addEventListener('blur', validateFullName);
+            phoneNumberInput.addEventListener('blur', validatePhoneNumber);
+            programSelect.addEventListener('blur', validateProgramSelect);
+
+            fullNameInput.addEventListener('input', () => {
+                if (fullNameInput.value.trim().length >= 3) clearError(fullNameInput, fullNameError);
+            });
+            phoneNumberInput.addEventListener('input', () => {
+                const val = phoneNumberInput.value.trim().replace(/[\s\-()]/g, '');
+                if (val.length >= 8 && /^[\d+]+$/.test(val)) clearError(phoneNumberInput, phoneNumberError);
+            });
+            programSelect.addEventListener('change', () => {
+                if (programSelect.value) clearError(programSelect, programSelectError);
+            });
+
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const isFullNameValid = validateFullName();
+                const isPhoneValid = validatePhoneNumber();
+                const isProgramValid = validateProgramSelect();
+
+                if (!isFullNameValid || !isPhoneValid || !isProgramValid) {
+                    const firstError = document.querySelector(
+                        '.form__group input.error, .form__group select.error');
+                    if (firstError) {
+                        firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        firstError.focus();
+                    }
+                    return;
+                }
+
+                const fullName = fullNameInput.value.trim();
+                const phone = phoneNumberInput.value.trim();
+                const program = programSelect.value;
+                const message = document.getElementById('message').value.trim();
+
+                // Language-aware WhatsApp message
+                let whatsappMessage;
+                if (currentLang === 'fr') {
+                    whatsappMessage =
+                        `As-salamu alaykum wa rahmatullahi wa barakatuh%0A` +
+                        `Je souhaite m'inscrire à la Mahdharah Par le Coran Nous Sommes Guidés.%0A%0A` +
+                        `👤 Nom: ${encodeURIComponent(fullName)}%0A` +
+                        `📞 Téléphone: ${encodeURIComponent(phone)}%0A` +
+                        `📚 Programme: ${encodeURIComponent(program)}%0A` +
+                        (message ? `💬 Message: ${encodeURIComponent(message)}%0A` : '') +
+                        `%0AMerci beaucoup.`;
+                } else {
+                    whatsappMessage =
+                        `السلام عليكم ورحمة الله وبركاته%0A` +
+                        `أرغب في التسجيل في محظرة بالقرآن نهتدي.%0A%0A` +
+                        `👤 الاسم: ${encodeURIComponent(fullName)}%0A` +
+                        `📞 الهاتف: ${encodeURIComponent(phone)}%0A` +
+                        `📚 البرنامج: ${encodeURIComponent(program)}%0A` +
+                        (message ? `💬 رسالة: ${encodeURIComponent(message)}%0A` : '') +
+                        `%0Aوشكراً جزيلاً.`;
+                }
+
+                contactForm.style.display = 'none';
+                formSuccess.classList.add('form__success--visible');
+
+                setTimeout(() => {
+                    window.open(`https://wa.me/22224760004?text=${whatsappMessage}`, '_blank',
+                        'noopener');
+                }, 1200);
+
+                setTimeout(() => {
+                    contactForm.style.display = '';
+                    formSuccess.classList.remove('form__success--visible');
+                    contactForm.reset();
+                }, 8000);
+            });
+
+            // =====================================================
+            // 8. SET CURRENT YEAR
+            // =====================================================
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            // =====================================================
+            // 9. SMOOTH SCROLL FOR ANCHOR LINKS
+            // =====================================================
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        e.preventDefault();
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            });
+
+            // =====================================================
+            // 10. INITIALIZATION LOG
+            // =====================================================
+            console.log('%c🕌 محظرة بالقرآن نهتدي %c— Production Ready',
+                'font-size:1.4em;color:#064e3b;font-weight:bold;',
+                'font-size:1em;color:#d97706;');
+            console.log('%cUstaza Oum Mohamed | Ayn Al-Talh, Nouakchott',
+                'color:#6b6352;font-style:italic;');
+            console.log('%c🌐 Bilingual AR/FR | Vanilla CSS + JS | No heavy frameworks',
+                'color:#0d8a6a;');
+            console.log('%c📱 WhatsApp: +222 24760004', 'color:#25d366;');
+        })();
+    </script>
+</body>
+</html>
